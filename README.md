@@ -30,7 +30,7 @@ The project includes data validation, logging, and RESTful API design using Fast
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 address-book-api
 ├── app/
