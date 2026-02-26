@@ -69,20 +69,20 @@ Swagger Docs: http://127.0.0.1:8000/docs
 ### Create Address
     POST /addresses
     {
-        "name": "John Doe",
-        "street": "123 Main Street",
+        "name": "My Sample Manila Name",
+        "street": "111 Sample Manila Street",
         "city": "Manila",
-        "latitude": 14.5995,
-        "longitude": 120.9842
+        "latitude": 16.5995,
+        "longitude": 122.9842
     }
 ### Update Address
     PUT /addresses/{id}
     {
-        "name": "John Doe",
-        "street": "123 Main Street",
-        "city": "Manila",
-        "latitude": 14.5995,
-        "longitude": 120.9842
+        "name": "Updated Manila Name",
+        "street": "222 Updated Manila Street",
+        "city": "Manila City",
+        "latitude": 15.6760,
+        "longitude": 122.0437
     }
 ### Delete Address
     DELETE /addresses/{id}
